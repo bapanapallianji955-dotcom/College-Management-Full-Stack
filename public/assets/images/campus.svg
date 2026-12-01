@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">College campus at dusk</title>
+  <desc id="desc">An abstract illustrated campus with trees, a central academic building, and a dark green sky.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#1f3c31"/><stop offset="1" stop-color="#0d1b1d"/></linearGradient>
+    <linearGradient id="hill" x1="0" x2="1"><stop stop-color="#1c4032"/><stop offset="1" stop-color="#4e6f3f"/></linearGradient>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#d9f1d4" stop-opacity=".55"/><stop offset="1" stop-color="#9fc2a2" stop-opacity=".16"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1280" cy="178" r="115" fill="#e6d9a2" opacity=".82"/>
+  <circle cx="1280" cy="178" r="160" fill="#d8cf92" opacity=".13" filter="url(#blur)"/>
+  <path d="M0 590 Q260 480 520 610 T1050 570 T1600 545 V1000 H0Z" fill="url(#hill)" opacity=".75"/>
+  <path d="M0 690 Q300 600 600 720 T1200 660 T1600 680 V1000 H0Z" fill="#101e1c" opacity=".92"/>
+  <g opacity=".46" fill="#091513">
+    <circle cx="130" cy="602" r="90"/><circle cx="245" cy="620" r="112"/><circle cx="1410" cy="610" r="100"/><circle cx="1510" cy="650" r="135"/>
+  </g>
+  <g transform="translate(420 345)">
+    <rect x="0" y="150" width="760" height="300" rx="14" fill="#243d35" stroke="#b4d1ad" stroke-opacity=".32" stroke-width="5"/>
+    <path d="M-50 160 L380 0 L810 160Z" fill="#6d8c56" stroke="#d5e5c9" stroke-opacity=".32" stroke-width="5"/>
+    <rect x="290" y="260" width="180" height="190" rx="8" fill="#173028"/>
+    <path d="M290 260 L380 210 L470 260Z" fill="#5b7445"/>
+    <g fill="url(#glass)"><rect x="65" y="215" width="95" height="115" rx="7"/><rect x="205" y="215" width="95" height="115" rx="7"/><rect x="500" y="215" width="95" height="115" rx="7"/><rect x="640" y="215" width="95" height="115" rx="7"/></g>
+    <g fill="#e8ddb0"><rect x="92" y="242" width="12" height="48"/><rect x="126" y="242" width="12" height="48"/><rect x="232" y="242" width="12" height="48"/><rect x="266" y="242" width="12" height="48"/><rect x="527" y="242" width="12" height="48"/><rect x="561" y="242" width="12" height="48"/><rect x="667" y="242" width="12" height="48"/><rect x="701" y="242" width="12" height="48"/></g>
+  </g>
+  <g fill="#91ae71" opacity=".85"><circle cx="190" cy="760" r="25"/><circle cx="245" cy="748" r="38"/><circle cx="1350" cy="780" r="31"/><circle cx="1420" cy="758" r="42"/></g>
+  <path d="M0 875 H1600" stroke="#9cbd86" stroke-opacity=".2" stroke-width="3"/>
+  <g fill="#dce9ca" opacity=".8"><circle cx="182" cy="155" r="3"/><circle cx="332" cy="112" r="2"/><circle cx="852" cy="165" r="3"/><circle cx="1050" cy="90" r="2"/><circle cx="1474" cy="262" r="3"/></g>
+</svg>
