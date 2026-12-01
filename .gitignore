@@ -2,8 +2,11 @@ node_modules/
 dist/
 data/
 *.log
-.env*
+.env
+.env.*
 !.env.example
 __pycache__/
 *.py[cod]
 .venv/
+coverage/
+.vite/

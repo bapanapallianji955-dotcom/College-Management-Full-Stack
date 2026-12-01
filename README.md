@@ -1,6 +1,6 @@
-# CampusOS — Full-stack College Management System
+# College-Management-Full-Stack
 
-A React + Vite frontend and Express API backed by an on-disk SQLite database (using sql.js), with a private Python FastAPI service for admin analytics. Students can register, sign in, update profiles, and view their enrolled courses, fees, attendance and notices. Administrators can manage students, courses and enrollments, fee and attendance summaries, department/semester analytics, and print reports. Passwords are bcrypt-hashed and protected API endpoints enforce student/admin roles.
+CampusOS is a React + Vite frontend and Express API backed by an on-disk SQLite database (using sql.js), with a private Python FastAPI service for admin analytics. Students can register, sign in, update profiles, and view their enrolled courses, fees, attendance and notices. Administrators can manage students, courses and enrollments, fee and attendance summaries, department/semester analytics, and print reports. Passwords are bcrypt-hashed and protected API endpoints enforce student/admin roles.
 
 ## Requirements and setup
 
